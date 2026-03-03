@@ -15,14 +15,14 @@ The computer generates a random choice using Math.random() and compares it with 
 <hr>
 
 <h3>🧠 How It Works</h3>
-<Li type="a">The user clicks on one of the three buttons.</Li>
-<Li type="a">JavaScript generates a random number between 0 and 3.</Li>
-<Li type="a">Based on the number, the computer selects Bat, Ball, or Stump.</Li>
-<Li type="a">Conditional statements determine:</Li>
+<Li type="i">The user clicks on one of the three buttons.</Li>
+<Li type="i">JavaScript generates a random number between 0 and 3.</Li>
+<Li type="i">Based on the number, the computer selects Bat, Ball, or Stump.</Li>
+<Li type="i">Conditional statements determine:</Li>
 <Li>Win</Li>
 <Li>Lose</Li>
 <Li>Tie</Li>
-<Li type="a">The result is displayed using alert messages.</Li>
+<Li type="i">The result is displayed using alert messages.</Li>
 <hr>
 
 <h3>🛠️ Technologies Used</h3>
